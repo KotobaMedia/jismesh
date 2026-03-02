@@ -11,6 +11,8 @@ mod meshpoint;
 pub use meshpoint::to_meshpoint;
 mod envelope;
 pub use envelope::{to_envelope, to_intersects};
+mod polygon;
+pub use polygon::to_meshcode_from_polygon;
 
 const UNIT_LAT_LV1: f64 = 2.0 / 3.0;
 const UNIT_LON_LV1: f64 = 1.0;
